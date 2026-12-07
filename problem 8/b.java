@@ -18,7 +18,6 @@ class Fast_Food extends Restaurant{
     }
     @Override
     int estimateDelivdryTime(int time) {
-        // TODO Auto-generated method stub
         return 20;
     }
     @Override 
@@ -33,7 +32,6 @@ class Fine_Dining extends Restaurant{
     }
     @Override
     int estimateDelivdryTime(int time) {
-        // TODO Auto-generated method stub
         return 60;
     }
 }
